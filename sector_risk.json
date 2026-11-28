@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T15:58:27.311605+09:00",
-  "date": "20261128",
+  "updated_at": "2026-11-29T01:42:30.775234+09:00",
+  "date": "20261129",
   "window_days": 14,
   "sectors": [
     "반도체·AI",
@@ -17,9 +17,15 @@
   "sector_stats": {
     "반도체·AI": {
       "score": 10,
-      "positive_count": 25,
+      "positive_count": 24,
       "negative_count": 6,
       "recent_events": [
+        {
+          "date": "20261129",
+          "type": "positive",
+          "headline": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+          "score": 1
+        },
         {
           "date": "20261128",
           "type": "positive",
@@ -43,12 +49,6 @@
           "type": "negative",
           "headline": "[거시분석] Israeli judges recommend dropping most seriou...",
           "score": -2
-        },
-        {
-          "date": "20261125",
-          "type": "positive",
-          "headline": "US attorney general dodges questions about Nvidia investigation",
-          "score": 1
         }
       ]
     },
@@ -95,6 +95,12 @@
       "negative_count": 1,
       "recent_events": [
         {
+          "date": "20261129",
+          "type": "positive",
+          "headline": "[거시분석] Two staff killed in Israeli strike on Gaza me...",
+          "score": 1
+        },
+        {
           "date": "20261128",
           "type": "positive",
           "headline": "[거시분석] Israeli ‘direct hit ‘on Doctors Without Borde...",
@@ -117,12 +123,6 @@
           "type": "positive",
           "headline": "[거시분석] Russia's own figures show it has lost nearly ...",
           "score": 3
-        },
-        {
-          "date": "20261124",
-          "type": "positive",
-          "headline": "[거시분석] UK sanctions top Myanmar military leaders aft...",
-          "score": 2
         }
       ]
     },
@@ -139,9 +139,9 @@
       "recent_events": []
     },
     "금융": {
-      "score": -10,
+      "score": -9,
       "positive_count": 0,
-      "negative_count": 8,
+      "negative_count": 7,
       "recent_events": [
         {
           "date": "20261126",
@@ -176,8 +176,8 @@
       ]
     },
     "우주ETF": {
-      "score": 8,
-      "positive_count": 8,
+      "score": 7,
+      "positive_count": 7,
       "negative_count": 0,
       "recent_events": [
         {
@@ -224,6 +224,12 @@
       "negative_count": 20,
       "recent_events": [
         {
+          "date": "20261129",
+          "type": "negative",
+          "headline": "[거시분석] Two staff killed in Israeli strike on Gaza me...",
+          "score": -2
+        },
+        {
           "date": "20261128",
           "type": "negative",
           "headline": "[거시분석] Israeli ‘direct hit ‘on Doctors Without Borde...",
@@ -246,51 +252,11 @@
           "type": "negative",
           "headline": "[거시분석] Israeli judges recommend dropping most seriou...",
           "score": -7
-        },
-        {
-          "date": "20261125",
-          "type": "negative",
-          "headline": "美USTR, 14개 경제주체에 과잉생산 관세…\"韓 15% 상한 유지\"",
-          "score": -1
         }
       ]
     }
   },
   "event_history": [
-    {
-      "date": "20261114",
-      "headline": "Setback for SpaceX Starship rocket's double-catch test",
-      "impacts": {
-        "우주ETF": 1
-      },
-      "source": "keyword"
-    },
-    {
-      "date": "20261114",
-      "headline": "Nvidia scandal fallout widens as Trump's treasury secretary blames cabinet colleague",
-      "impacts": {
-        "반도체·AI": 1
-      },
-      "source": "keyword"
-    },
-    {
-      "date": "20261114",
-      "headline": "How a sex scandal at Nvidia is putting pressure on the White House",
-      "impacts": {
-        "반도체·AI": 1
-      },
-      "source": "keyword"
-    },
-    {
-      "date": "20261114",
-      "headline": "[거시분석] Rosenberg: Uncompromising Putin ups demands f...",
-      "impacts": {
-        "방산": 1,
-        "전체시장": -4,
-        "금융": -1
-      },
-      "source": "geo_categories"
-    },
     {
       "date": "20261115",
       "headline": "'Can you believe it?': SpaceX catches part of its Starship rocket on return to Earth",
@@ -752,9 +718,26 @@
         "전체시장": -2
       },
       "source": "geo_categories"
+    },
+    {
+      "date": "20261129",
+      "headline": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "impacts": {
+        "반도체·AI": 1
+      },
+      "source": "keyword"
+    },
+    {
+      "date": "20261129",
+      "headline": "[거시분석] Two staff killed in Israeli strike on Gaza me...",
+      "impacts": {
+        "방산": 1,
+        "전체시장": -2
+      },
+      "source": "geo_categories"
     }
   ],
-  "total_negatives": 40,
-  "total_positives": 50,
+  "total_negatives": 39,
+  "total_positives": 48,
   "risk_level": "EXTREME"
 }
