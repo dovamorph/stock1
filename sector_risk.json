@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T01:42:30.775234+09:00",
+  "updated_at": "2026-11-29T08:28:15.046822+09:00",
   "date": "20261129",
   "window_days": 14,
   "sectors": [
@@ -53,10 +53,16 @@
       ]
     },
     "건설": {
-      "score": -7,
+      "score": -9,
       "positive_count": 0,
-      "negative_count": 5,
+      "negative_count": 6,
       "recent_events": [
+        {
+          "date": "20261129",
+          "type": "negative",
+          "headline": "[거시분석] Dozens killed in Myanmar military strikes on ...",
+          "score": -2
+        },
         {
           "date": "20261125",
           "type": "negative",
@@ -80,12 +86,6 @@
           "type": "negative",
           "headline": "[거시분석] Inside the old gas pipeline where Ukraine is ...",
           "score": -1
-        },
-        {
-          "date": "20261117",
-          "type": "negative",
-          "headline": "[거시분석] Ukraine accuses Russia of targeting rescue op...",
-          "score": -2
         }
       ]
     },
@@ -97,8 +97,8 @@
         {
           "date": "20261129",
           "type": "positive",
-          "headline": "[거시분석] Two staff killed in Israeli strike on Gaza me...",
-          "score": 1
+          "headline": "[거시분석] Dozens killed in Myanmar military strikes on ...",
+          "score": 3
         },
         {
           "date": "20261128",
@@ -127,10 +127,17 @@
       ]
     },
     "전력·에너지": {
-      "score": 0,
-      "positive_count": 0,
+      "score": 1,
+      "positive_count": 1,
       "negative_count": 0,
-      "recent_events": []
+      "recent_events": [
+        {
+          "date": "20261129",
+          "type": "positive",
+          "headline": "수은, 두산에너빌리티 SMR 전용공장에 7천억원 지원",
+          "score": 1
+        }
+      ]
     },
     "로봇": {
       "score": 0,
@@ -176,10 +183,16 @@
       ]
     },
     "우주ETF": {
-      "score": 7,
-      "positive_count": 7,
+      "score": 8,
+      "positive_count": 8,
       "negative_count": 0,
       "recent_events": [
+        {
+          "date": "20261129",
+          "type": "positive",
+          "headline": "\"이란, 중동 미군 때릴때 스타링크로 드론 조준…머스크 격분\"",
+          "score": 1
+        },
         {
           "date": "20261126",
           "type": "positive",
@@ -203,12 +216,6 @@
           "type": "positive",
           "headline": "'Can you believe it?': SpaceX catches part of its Starship rocket on return to Earth",
           "score": 1
-        },
-        {
-          "date": "20261116",
-          "type": "positive",
-          "headline": "Zelensky urges US and Musk to lift Starlink restrictions and be on 'right side of history'",
-          "score": 1
         }
       ]
     },
@@ -226,8 +233,8 @@
         {
           "date": "20261129",
           "type": "negative",
-          "headline": "[거시분석] Two staff killed in Israeli strike on Gaza me...",
-          "score": -2
+          "headline": "[거시분석] Dozens killed in Myanmar military strikes on ...",
+          "score": -4
         },
         {
           "date": "20261128",
@@ -729,15 +736,32 @@
     },
     {
       "date": "20261129",
-      "headline": "[거시분석] Two staff killed in Israeli strike on Gaza me...",
+      "headline": "\"이란, 중동 미군 때릴때 스타링크로 드론 조준…머스크 격분\"",
       "impacts": {
-        "방산": 1,
-        "전체시장": -2
+        "우주ETF": 1
+      },
+      "source": "keyword"
+    },
+    {
+      "date": "20261129",
+      "headline": "수은, 두산에너빌리티 SMR 전용공장에 7천억원 지원",
+      "impacts": {
+        "전력·에너지": 1
+      },
+      "source": "keyword"
+    },
+    {
+      "date": "20261129",
+      "headline": "[거시분석] Dozens killed in Myanmar military strikes on ...",
+      "impacts": {
+        "방산": 3,
+        "건설": -2,
+        "전체시장": -4
       },
       "source": "geo_categories"
     }
   ],
-  "total_negatives": 39,
-  "total_positives": 48,
+  "total_negatives": 40,
+  "total_positives": 50,
   "risk_level": "EXTREME"
 }
