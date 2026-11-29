@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-29 19:17",
+  "updated": "2026-11-30 03:52",
   "indicators": {
     "usdkrw": {
       "label": "USD/KRW",
-      "value": 1334.0,
+      "value": 1333.0,
       "unit": "원",
-      "change": -9.6,
-      "change_pct": -0.72,
+      "change": -10.5,
+      "change_pct": -0.78,
       "signal": "🟢",
       "desc": "원화 강세"
     },
