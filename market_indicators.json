@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29 11:01",
+  "updated": "2026-11-29 19:17",
   "indicators": {
     "usdkrw": {
       "label": "USD/KRW",
@@ -30,12 +30,12 @@
     },
     "gold": {
       "label": "금",
-      "value": 3639.6,
+      "value": 3668.5,
       "unit": "$/oz",
-      "change": 103.8,
-      "change_pct": 2.94,
+      "change": 132.7,
+      "change_pct": 3.75,
       "signal": "🔴",
-      "desc": "$3,640/oz"
+      "desc": "$3,668/oz"
     }
   }
 }
