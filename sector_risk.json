@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T08:48:57.986077+09:00",
+  "updated_at": "2026-11-30T16:06:25.010274+09:00",
   "date": "20261130",
   "window_days": 14,
   "sectors": [
@@ -17,15 +17,9 @@
   "sector_stats": {
     "반도체·AI": {
       "score": 10,
-      "positive_count": 25,
+      "positive_count": 24,
       "negative_count": 6,
       "recent_events": [
-        {
-          "date": "20261130",
-          "type": "positive",
-          "headline": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-          "score": 1
-        },
         {
           "date": "20261129",
           "type": "positive",
@@ -49,6 +43,12 @@
           "type": "positive",
           "headline": "Trump's accounts traded Nvidia shares 44 times this year, records show",
           "score": 1
+        },
+        {
+          "date": "20261126",
+          "type": "negative",
+          "headline": "[거시분석] Israeli judges recommend dropping most seriou...",
+          "score": -2
         }
       ]
     },
@@ -60,7 +60,7 @@
         {
           "date": "20261130",
           "type": "negative",
-          "headline": "[거시분석] Taiwan's opposition fends off Beijing critic ...",
+          "headline": "[거시분석] Dozens killed in Myanmar military strikes on ...",
           "score": -2
         },
         {
@@ -91,19 +91,13 @@
     },
     "방산": {
       "score": 10,
-      "positive_count": 17,
+      "positive_count": 16,
       "negative_count": 0,
       "recent_events": [
         {
           "date": "20261130",
           "type": "positive",
-          "headline": "러, 우크라 담배공장 공습…\"탄약 제조\" 주장",
-          "score": 1
-        },
-        {
-          "date": "20261130",
-          "type": "positive",
-          "headline": "[거시분석] Taiwan's opposition fends off Beijing critic ...",
+          "headline": "[거시분석] Dozens killed in Myanmar military strikes on ...",
           "score": 3
         },
         {
@@ -122,6 +116,12 @@
           "date": "20261127",
           "type": "positive",
           "headline": "[거시분석] Two Italians killed in strike in Kuwait, as I...",
+          "score": 1
+        },
+        {
+          "date": "20261126",
+          "type": "positive",
+          "headline": "[거시분석] Israeli judges recommend dropping most seriou...",
           "score": 1
         }
       ]
@@ -220,19 +220,13 @@
     },
     "전체시장": {
       "score": -10,
-      "positive_count": 1,
+      "positive_count": 0,
       "negative_count": 20,
       "recent_events": [
         {
           "date": "20261130",
-          "type": "positive",
-          "headline": "NH증권 \"증시 반등 시작은 증권주부터…배당수익률 주목\"",
-          "score": 1
-        },
-        {
-          "date": "20261130",
           "type": "negative",
-          "headline": "[거시분석] Taiwan's opposition fends off Beijing critic ...",
+          "headline": "[거시분석] Dozens killed in Myanmar military strikes on ...",
           "score": -4
         },
         {
@@ -252,6 +246,12 @@
           "type": "negative",
           "headline": "[거시분석] Two Italians killed in strike in Kuwait, as I...",
           "score": -4
+        },
+        {
+          "date": "20261126",
+          "type": "negative",
+          "headline": "Brazil blasts ‘unacceptable’ new US tariff proposals",
+          "score": -1
         }
       ]
     }
@@ -712,14 +712,6 @@
     },
     {
       "date": "20261130",
-      "headline": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "impacts": {
-        "반도체·AI": 1
-      },
-      "source": "keyword"
-    },
-    {
-      "date": "20261130",
       "headline": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
       "impacts": {
         "우주ETF": 1
@@ -728,23 +720,7 @@
     },
     {
       "date": "20261130",
-      "headline": "러, 우크라 담배공장 공습…\"탄약 제조\" 주장",
-      "impacts": {
-        "방산": 1
-      },
-      "source": "keyword"
-    },
-    {
-      "date": "20261130",
-      "headline": "NH증권 \"증시 반등 시작은 증권주부터…배당수익률 주목\"",
-      "impacts": {
-        "전체시장": 1
-      },
-      "source": "keyword"
-    },
-    {
-      "date": "20261130",
-      "headline": "[거시분석] Taiwan's opposition fends off Beijing critic ...",
+      "headline": "[거시분석] Dozens killed in Myanmar military strikes on ...",
       "impacts": {
         "방산": 3,
         "건설": -2,
@@ -754,6 +730,6 @@
     }
   ],
   "total_negatives": 39,
-  "total_positives": 50,
+  "total_positives": 47,
   "risk_level": "EXTREME"
 }
