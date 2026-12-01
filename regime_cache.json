@@ -1,21 +1,21 @@
 {
-  "regime": "BEAR",
-  "label": "약세장 🔴",
-  "kospi": 4915.68,
-  "ma20": 5154.25,
-  "ma60": 6016.1,
-  "ret_5d": 4.4,
-  "ret_20d": -16.1,
+  "regime": "SIDEWAYS",
+  "label": "횡보장 🟡",
+  "kospi": 5287.82,
+  "ma20": 5125.69,
+  "ma60": 5990.3,
+  "ret_5d": 5.63,
+  "ret_20d": -6.39,
   "vol_trend": false,
-  "cycle_stage": "recovery",
-  "cycle_multiplier_adj": 0.2,
-  "longterm_new_buy_ok": false,
+  "cycle_stage": "uptrend",
+  "cycle_multiplier_adj": 0.0,
+  "longterm_new_buy_ok": true,
   "daytrend_new_buy_ok": false,
   "params": {
-    "label": "약세장 🔴",
-    "allow_new_longterm": false,
+    "label": "횡보장 🟡",
+    "allow_new_longterm": true,
     "allow_new_daytrend": false,
-    "position_multiplier": 0.0,
+    "position_multiplier": 0.6,
     "long_tp": [
       0.3,
       0.4
@@ -26,9 +26,9 @@
     ],
     "long_sl": -0.15,
     "short_sl": -0.15,
-    "min_buy_score": 9,
+    "min_buy_score": 6,
     "trailing_stop": 0.1
   },
-  "effective_position_multiplier": 0.2,
-  "cached_at": "2026-12-01T00:03:04.022389"
+  "effective_position_multiplier": 0.6,
+  "cached_at": "2026-12-01T00:33:33.796411"
 }
