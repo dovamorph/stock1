@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T05:57:35.775101+09:00",
+  "updated_at": "2026-12-01T19:28:33.242273+09:00",
   "date": "20261201",
   "window_days": 14,
   "sectors": [
@@ -17,26 +17,26 @@
   "sector_stats": {
     "반도체·AI": {
       "score": 10,
-      "positive_count": 23,
-      "negative_count": 7,
+      "positive_count": 24,
+      "negative_count": 6,
       "recent_events": [
         {
           "date": "20261201",
           "type": "positive",
-          "headline": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+          "headline": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
           "score": 1
         },
         {
           "date": "20261201",
           "type": "positive",
-          "headline": "Nvidia touts new export control as Huang readies for US Congress hearings",
+          "headline": "How Nvidia became a money-making machine worth trillions",
           "score": 1
         },
         {
           "date": "20261201",
-          "type": "negative",
-          "headline": "가나서 금융기관 사이버 공격…현금 인출 일시 제한",
-          "score": -1
+          "type": "positive",
+          "headline": "Nvidia’s Jensen Huang to appear before US Congress: What to expect",
+          "score": 1
         },
         {
           "date": "20261129",
@@ -55,14 +55,8 @@
     "건설": {
       "score": -10,
       "positive_count": 0,
-      "negative_count": 8,
+      "negative_count": 7,
       "recent_events": [
-        {
-          "date": "20261201",
-          "type": "negative",
-          "headline": "[거시분석] Ukraine curbing of news reports on Russian st...",
-          "score": -1
-        },
         {
           "date": "20261130",
           "type": "negative",
@@ -86,31 +80,25 @@
           "type": "negative",
           "headline": "[거시분석] UK sanctions top Myanmar military leaders aft...",
           "score": -1
+        },
+        {
+          "date": "20261120",
+          "type": "negative",
+          "headline": "[거시분석] Russia targets Kyiv crossings days after Ukra...",
+          "score": -1
         }
       ]
     },
     "방산": {
       "score": 10,
-      "positive_count": 17,
-      "negative_count": 1,
+      "positive_count": 16,
+      "negative_count": 0,
       "recent_events": [
         {
           "date": "20261201",
           "type": "positive",
-          "headline": "에스토니아, 러 국경 전면 폐쇄…러시아와 긴장 고조(종합)",
+          "headline": "[거시분석] An Iran-US deal is still possible",
           "score": 1
-        },
-        {
-          "date": "20261201",
-          "type": "negative",
-          "headline": "예멘 반군 후티 \"유엔·오만 통해 사우디에 포괄적 휴전 제안\"",
-          "score": -1
-        },
-        {
-          "date": "20261201",
-          "type": "positive",
-          "headline": "[거시분석] Ukraine curbing of news reports on Russian st...",
-          "score": 2
         },
         {
           "date": "20261130",
@@ -123,6 +111,18 @@
           "type": "positive",
           "headline": "[거시분석] Taiwan's opposition fends off Beijing critic ...",
           "score": 3
+        },
+        {
+          "date": "20261128",
+          "type": "positive",
+          "headline": "[거시분석] Israeli ‘direct hit ‘on Doctors Without Borde...",
+          "score": 1
+        },
+        {
+          "date": "20261127",
+          "type": "positive",
+          "headline": "[거시분석] Two Italians killed in strike in Kuwait, as I...",
+          "score": 1
         }
       ]
     },
@@ -139,10 +139,16 @@
       "recent_events": []
     },
     "금융": {
-      "score": -8,
+      "score": -9,
       "positive_count": 0,
-      "negative_count": 6,
+      "negative_count": 7,
       "recent_events": [
+        {
+          "date": "20261201",
+          "type": "negative",
+          "headline": "[거시분석] An Iran-US deal is still possible",
+          "score": -1
+        },
         {
           "date": "20261126",
           "type": "negative",
@@ -165,12 +171,6 @@
           "date": "20261124",
           "type": "negative",
           "headline": "[거시분석] UK sanctions top Myanmar military leaders aft...",
-          "score": -1
-        },
-        {
-          "date": "20261123",
-          "type": "negative",
-          "headline": "[거시분석] Boy, 7, pulled alive from rubble hours after ...",
           "score": -1
         }
       ]
@@ -220,20 +220,14 @@
     },
     "전체시장": {
       "score": -10,
-      "positive_count": 1,
+      "positive_count": 0,
       "negative_count": 20,
       "recent_events": [
         {
           "date": "20261201",
-          "type": "positive",
-          "headline": "예멘 반군 후티 \"유엔·오만 통해 사우디에 포괄적 휴전 제안\"",
-          "score": 1
-        },
-        {
-          "date": "20261201",
           "type": "negative",
-          "headline": "[거시분석] Ukraine curbing of news reports on Russian st...",
-          "score": -3
+          "headline": "[거시분석] An Iran-US deal is still possible",
+          "score": -2
         },
         {
           "date": "20261130",
@@ -252,6 +246,12 @@
           "type": "negative",
           "headline": "[거시분석] Israeli ‘direct hit ‘on Doctors Without Borde...",
           "score": -2
+        },
+        {
+          "date": "20261127",
+          "type": "negative",
+          "headline": "[거시분석] Two Italians killed in strike in Kuwait, as I...",
+          "score": -4
         }
       ]
     }
@@ -681,7 +681,7 @@
     },
     {
       "date": "20261201",
-      "headline": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "headline": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
       "impacts": {
         "반도체·AI": 1
       },
@@ -689,7 +689,7 @@
     },
     {
       "date": "20261201",
-      "headline": "Nvidia touts new export control as Huang readies for US Congress hearings",
+      "headline": "How Nvidia became a money-making machine worth trillions",
       "impacts": {
         "반도체·AI": 1
       },
@@ -697,41 +697,24 @@
     },
     {
       "date": "20261201",
-      "headline": "에스토니아, 러 국경 전면 폐쇄…러시아와 긴장 고조(종합)",
+      "headline": "Nvidia’s Jensen Huang to appear before US Congress: What to expect",
       "impacts": {
-        "방산": 1
+        "반도체·AI": 1
       },
       "source": "keyword"
     },
     {
       "date": "20261201",
-      "headline": "가나서 금융기관 사이버 공격…현금 인출 일시 제한",
+      "headline": "[거시분석] An Iran-US deal is still possible",
       "impacts": {
-        "반도체·AI": -1
-      },
-      "source": "keyword"
-    },
-    {
-      "date": "20261201",
-      "headline": "예멘 반군 후티 \"유엔·오만 통해 사우디에 포괄적 휴전 제안\"",
-      "impacts": {
-        "방산": -1,
-        "전체시장": 1
-      },
-      "source": "keyword"
-    },
-    {
-      "date": "20261201",
-      "headline": "[거시분석] Ukraine curbing of news reports on Russian st...",
-      "impacts": {
-        "방산": 2,
-        "건설": -1,
-        "전체시장": -3
+        "방산": 1,
+        "전체시장": -2,
+        "금융": -1
       },
       "source": "geo_categories"
     }
   ],
-  "total_negatives": 42,
-  "total_positives": 46,
+  "total_negatives": 40,
+  "total_positives": 45,
   "risk_level": "EXTREME"
 }
