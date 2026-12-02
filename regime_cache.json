@@ -1,13 +1,13 @@
 {
   "regime": "SIDEWAYS",
   "label": "횡보장 🟡",
-  "kospi": NaN,
-  "ma20": NaN,
-  "ma60": NaN,
-  "ret_5d": NaN,
-  "ret_20d": NaN,
+  "kospi": 5221.17,
+  "ma20": 5122.35,
+  "ma60": 5989.19,
+  "ret_5d": 4.3,
+  "ret_20d": -7.57,
   "vol_trend": false,
-  "cycle_stage": "unknown",
+  "cycle_stage": "uptrend",
   "cycle_multiplier_adj": 0.0,
   "longterm_new_buy_ok": true,
   "daytrend_new_buy_ok": false,
@@ -30,5 +30,5 @@
     "trailing_stop": 0.1
   },
   "effective_position_multiplier": 0.6,
-  "cached_at": "2026-12-01T15:30:59.713046"
+  "cached_at": "2026-12-02T00:03:37.028404"
 }
