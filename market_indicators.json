@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-01 21:12",
+  "updated": "2026-12-02 19:52",
   "indicators": {
     "usdkrw": {
       "label": "USD/KRW",
-      "value": 1327.0,
+      "value": 1328.0,
       "unit": "원",
-      "change": -4.4,
-      "change_pct": -0.33,
-      "signal": "🟢",
+      "change": 4.3,
+      "change_pct": 0.33,
+      "signal": "🔴",
       "desc": "안정"
     },
     "wti": {
       "label": "WTI 유가",
-      "value": 83.71,
+      "value": 87.56,
       "unit": "$/배럴",
-      "change": 1.31,
-      "change_pct": 1.59,
+      "change": 1.15,
+      "change_pct": 1.33,
       "signal": "🔴",
-      "desc": "$83.7/배럴"
+      "desc": "$87.6/배럴"
     },
     "us10y": {
       "label": "미국 10년물",
-      "value": 4.923,
+      "value": 5.054,
       "unit": "%",
-      "change": -0.013,
-      "change_pct": -0.26,
-      "signal": "🟡",
-      "desc": "4.92% (위험)"
+      "change": 0.131,
+      "change_pct": 2.66,
+      "signal": "🔴",
+      "desc": "5.05% (위험)"
     },
     "gold": {
       "label": "금",
-      "value": 3683.1,
+      "value": 3655.2,
       "unit": "$/oz",
-      "change": 17.3,
-      "change_pct": 0.47,
-      "signal": "🟡",
-      "desc": "$3,683/oz"
+      "change": 27.5,
+      "change_pct": 0.76,
+      "signal": "🔴",
+      "desc": "$3,655/oz"
     }
   }
 }
