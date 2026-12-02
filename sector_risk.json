@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T19:28:33.242273+09:00",
-  "date": "20261201",
+  "updated_at": "2026-12-02T19:25:16.764191+09:00",
+  "date": "20261202",
   "window_days": 14,
   "sectors": [
     "반도체·AI",
@@ -17,9 +17,21 @@
   "sector_stats": {
     "반도체·AI": {
       "score": 10,
-      "positive_count": 24,
+      "positive_count": 23,
       "negative_count": 6,
       "recent_events": [
+        {
+          "date": "20261202",
+          "type": "positive",
+          "headline": "How Nvidia became a money-making machine worth trillions",
+          "score": 1
+        },
+        {
+          "date": "20261202",
+          "type": "positive",
+          "headline": "OpenAI models beat UK watchdog’s toughest-ever cybersecurity test",
+          "score": 1
+        },
         {
           "date": "20261201",
           "type": "positive",
@@ -37,25 +49,13 @@
           "type": "positive",
           "headline": "Nvidia’s Jensen Huang to appear before US Congress: What to expect",
           "score": 1
-        },
-        {
-          "date": "20261129",
-          "type": "positive",
-          "headline": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-          "score": 1
-        },
-        {
-          "date": "20261128",
-          "type": "positive",
-          "headline": "OpenAI countersues Apple over trade secrets as AI race heats up",
-          "score": 1
         }
       ]
     },
     "건설": {
-      "score": -10,
+      "score": -9,
       "positive_count": 0,
-      "negative_count": 7,
+      "negative_count": 6,
       "recent_events": [
         {
           "date": "20261130",
@@ -95,6 +95,12 @@
       "negative_count": 0,
       "recent_events": [
         {
+          "date": "20261202",
+          "type": "positive",
+          "headline": "[거시분석] Asbestos in the air: Russian strikes spark fe...",
+          "score": 1
+        },
+        {
           "date": "20261201",
           "type": "positive",
           "headline": "[거시분석] An Iran-US deal is still possible",
@@ -117,12 +123,6 @@
           "type": "positive",
           "headline": "[거시분석] Israeli ‘direct hit ‘on Doctors Without Borde...",
           "score": 1
-        },
-        {
-          "date": "20261127",
-          "type": "positive",
-          "headline": "[거시분석] Two Italians killed in strike in Kuwait, as I...",
-          "score": 1
         }
       ]
     },
@@ -139,10 +139,16 @@
       "recent_events": []
     },
     "금융": {
-      "score": -9,
+      "score": -10,
       "positive_count": 0,
-      "negative_count": 7,
+      "negative_count": 8,
       "recent_events": [
+        {
+          "date": "20261202",
+          "type": "negative",
+          "headline": "[거시분석] Asbestos in the air: Russian strikes spark fe...",
+          "score": -1
+        },
         {
           "date": "20261201",
           "type": "negative",
@@ -166,18 +172,12 @@
           "type": "negative",
           "headline": "[거시분석] Russia's own figures show it has lost nearly ...",
           "score": -1
-        },
-        {
-          "date": "20261124",
-          "type": "negative",
-          "headline": "[거시분석] UK sanctions top Myanmar military leaders aft...",
-          "score": -1
         }
       ]
     },
     "우주ETF": {
-      "score": 5,
-      "positive_count": 5,
+      "score": 4,
+      "positive_count": 4,
       "negative_count": 0,
       "recent_events": [
         {
@@ -203,12 +203,6 @@
           "type": "positive",
           "headline": "Charting the world’s biggest IPOs as Anthropic overtakes SpaceX",
           "score": 1
-        },
-        {
-          "date": "20261117",
-          "type": "positive",
-          "headline": "'Can you believe it?': SpaceX catches part of its Starship rocket on return to Earth",
-          "score": 1
         }
       ]
     },
@@ -223,6 +217,12 @@
       "positive_count": 0,
       "negative_count": 20,
       "recent_events": [
+        {
+          "date": "20261202",
+          "type": "negative",
+          "headline": "[거시분석] Asbestos in the air: Russian strikes spark fe...",
+          "score": -3
+        },
         {
           "date": "20261201",
           "type": "negative",
@@ -246,59 +246,11 @@
           "type": "negative",
           "headline": "[거시분석] Israeli ‘direct hit ‘on Doctors Without Borde...",
           "score": -2
-        },
-        {
-          "date": "20261127",
-          "type": "negative",
-          "headline": "[거시분석] Two Italians killed in strike in Kuwait, as I...",
-          "score": -4
         }
       ]
     }
   },
   "event_history": [
-    {
-      "date": "20261117",
-      "headline": "Nvidia dismisses 'Bring Jensen Back' campaign as Trump backs effort to reinstate ex boss",
-      "impacts": {
-        "반도체·AI": 1
-      },
-      "source": "keyword"
-    },
-    {
-      "date": "20261117",
-      "headline": "OpenAI sued by California over Hugging Face attack",
-      "impacts": {
-        "반도체·AI": 1
-      },
-      "source": "keyword"
-    },
-    {
-      "date": "20261117",
-      "headline": "'Can you believe it?': SpaceX catches part of its Starship rocket on return to Earth",
-      "impacts": {
-        "우주ETF": 1
-      },
-      "source": "keyword"
-    },
-    {
-      "date": "20261117",
-      "headline": "US moves to block China’s remote access to AI chips amid Nvidia scandal",
-      "impacts": {
-        "반도체·AI": 1
-      },
-      "source": "keyword"
-    },
-    {
-      "date": "20261117",
-      "headline": "[거시분석] Ukraine accuses Russia of targeting rescue op...",
-      "impacts": {
-        "방산": 3,
-        "건설": -2,
-        "전체시장": -4
-      },
-      "source": "geo_categories"
-    },
     {
       "date": "20261118",
       "headline": "As Trump and Xi meet, China's AI dreams face an unexpected hurdle: the Nvidia spy scandal",
@@ -712,9 +664,35 @@
         "금융": -1
       },
       "source": "geo_categories"
+    },
+    {
+      "date": "20261202",
+      "headline": "How Nvidia became a money-making machine worth trillions",
+      "impacts": {
+        "반도체·AI": 1
+      },
+      "source": "keyword"
+    },
+    {
+      "date": "20261202",
+      "headline": "OpenAI models beat UK watchdog’s toughest-ever cybersecurity test",
+      "impacts": {
+        "반도체·AI": 1
+      },
+      "source": "keyword"
+    },
+    {
+      "date": "20261202",
+      "headline": "[거시분석] Asbestos in the air: Russian strikes spark fe...",
+      "impacts": {
+        "방산": 1,
+        "전체시장": -3,
+        "금융": -1
+      },
+      "source": "geo_categories"
     }
   ],
   "total_negatives": 40,
-  "total_positives": 45,
+  "total_positives": 43,
   "risk_level": "EXTREME"
 }
