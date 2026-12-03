@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T19:25:16.764191+09:00",
-  "date": "20261202",
+  "updated_at": "2026-12-03T23:45:08.776465+09:00",
+  "date": "20261203",
   "window_days": 14,
   "sectors": [
     "반도체·AI",
@@ -17,46 +17,52 @@
   "sector_stats": {
     "반도체·AI": {
       "score": 10,
-      "positive_count": 23,
+      "positive_count": 24,
       "negative_count": 6,
       "recent_events": [
         {
-          "date": "20261202",
+          "date": "20261203",
           "type": "positive",
-          "headline": "How Nvidia became a money-making machine worth trillions",
+          "headline": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+          "score": 1
+        },
+        {
+          "date": "20261203",
+          "type": "positive",
+          "headline": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+          "score": 1
+        },
+        {
+          "date": "20261203",
+          "type": "positive",
+          "headline": "Live: Nvidia CEO Jensen Huang to face US Senate hearing over China ties",
+          "score": 1
+        },
+        {
+          "date": "20261203",
+          "type": "positive",
+          "headline": "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
           "score": 1
         },
         {
           "date": "20261202",
           "type": "positive",
-          "headline": "OpenAI models beat UK watchdog’s toughest-ever cybersecurity test",
-          "score": 1
-        },
-        {
-          "date": "20261201",
-          "type": "positive",
-          "headline": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-          "score": 1
-        },
-        {
-          "date": "20261201",
-          "type": "positive",
           "headline": "How Nvidia became a money-making machine worth trillions",
-          "score": 1
-        },
-        {
-          "date": "20261201",
-          "type": "positive",
-          "headline": "Nvidia’s Jensen Huang to appear before US Congress: What to expect",
           "score": 1
         }
       ]
     },
     "건설": {
-      "score": -9,
+      "score": -10,
       "positive_count": 0,
-      "negative_count": 6,
+      "negative_count": 7,
       "recent_events": [
+        {
+          "date": "20261203",
+          "type": "negative",
+          "headline": "[거시분석] Rubio warns Ukraine war risks spreading into ...",
+          "score": -1
+        },
         {
           "date": "20261130",
           "type": "negative",
@@ -80,12 +86,6 @@
           "type": "negative",
           "headline": "[거시분석] UK sanctions top Myanmar military leaders aft...",
           "score": -1
-        },
-        {
-          "date": "20261120",
-          "type": "negative",
-          "headline": "[거시분석] Russia targets Kyiv crossings days after Ukra...",
-          "score": -1
         }
       ]
     },
@@ -94,6 +94,12 @@
       "positive_count": 16,
       "negative_count": 0,
       "recent_events": [
+        {
+          "date": "20261203",
+          "type": "positive",
+          "headline": "[거시분석] Rubio warns Ukraine war risks spreading into ...",
+          "score": 2
+        },
         {
           "date": "20261202",
           "type": "positive",
@@ -117,12 +123,6 @@
           "type": "positive",
           "headline": "[거시분석] Taiwan's opposition fends off Beijing critic ...",
           "score": 3
-        },
-        {
-          "date": "20261128",
-          "type": "positive",
-          "headline": "[거시분석] Israeli ‘direct hit ‘on Doctors Without Borde...",
-          "score": 1
         }
       ]
     },
@@ -143,6 +143,12 @@
       "positive_count": 0,
       "negative_count": 8,
       "recent_events": [
+        {
+          "date": "20261203",
+          "type": "negative",
+          "headline": "[거시분석] Rubio warns Ukraine war risks spreading into ...",
+          "score": -1
+        },
         {
           "date": "20261202",
           "type": "negative",
@@ -166,12 +172,6 @@
           "type": "negative",
           "headline": "[거시분석] Israeli judges recommend dropping most seriou...",
           "score": -3
-        },
-        {
-          "date": "20261125",
-          "type": "negative",
-          "headline": "[거시분석] Russia's own figures show it has lost nearly ...",
-          "score": -1
         }
       ]
     },
@@ -218,6 +218,12 @@
       "negative_count": 20,
       "recent_events": [
         {
+          "date": "20261203",
+          "type": "negative",
+          "headline": "[거시분석] Rubio warns Ukraine war risks spreading into ...",
+          "score": -4
+        },
+        {
           "date": "20261202",
           "type": "negative",
           "headline": "[거시분석] Asbestos in the air: Russian strikes spark fe...",
@@ -240,51 +246,11 @@
           "type": "negative",
           "headline": "[거시분석] Taiwan's opposition fends off Beijing critic ...",
           "score": -4
-        },
-        {
-          "date": "20261128",
-          "type": "negative",
-          "headline": "[거시분석] Israeli ‘direct hit ‘on Doctors Without Borde...",
-          "score": -2
         }
       ]
     }
   },
   "event_history": [
-    {
-      "date": "20261118",
-      "headline": "As Trump and Xi meet, China's AI dreams face an unexpected hurdle: the Nvidia spy scandal",
-      "impacts": {
-        "반도체·AI": 1
-      },
-      "source": "keyword"
-    },
-    {
-      "date": "20261118",
-      "headline": "Nvidia says it won't reinstate Huang as it reports soaring sales",
-      "impacts": {
-        "반도체·AI": 1
-      },
-      "source": "keyword"
-    },
-    {
-      "date": "20261118",
-      "headline": "Nvidia partner Megaspeed being investigated by US government over chip exports",
-      "impacts": {
-        "반도체·AI": 1
-      },
-      "source": "keyword"
-    },
-    {
-      "date": "20261118",
-      "headline": "[거시분석] Putin's Crimean Bridge partly collapses as Ze...",
-      "impacts": {
-        "방산": 1,
-        "전체시장": -3,
-        "금융": -1
-      },
-      "source": "geo_categories"
-    },
     {
       "date": "20261119",
       "headline": "Nvidia says it won't reinstate Huang as it reports soaring sales",
@@ -690,9 +656,52 @@
         "금융": -1
       },
       "source": "geo_categories"
+    },
+    {
+      "date": "20261203",
+      "headline": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "impacts": {
+        "반도체·AI": 1
+      },
+      "source": "keyword"
+    },
+    {
+      "date": "20261203",
+      "headline": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+      "impacts": {
+        "반도체·AI": 1
+      },
+      "source": "keyword"
+    },
+    {
+      "date": "20261203",
+      "headline": "Live: Nvidia CEO Jensen Huang to face US Senate hearing over China ties",
+      "impacts": {
+        "반도체·AI": 1
+      },
+      "source": "keyword"
+    },
+    {
+      "date": "20261203",
+      "headline": "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
+      "impacts": {
+        "반도체·AI": 1
+      },
+      "source": "keyword"
+    },
+    {
+      "date": "20261203",
+      "headline": "[거시분석] Rubio warns Ukraine war risks spreading into ...",
+      "impacts": {
+        "방산": 2,
+        "건설": -1,
+        "전체시장": -4,
+        "금융": -1
+      },
+      "source": "geo_categories"
     }
   ],
-  "total_negatives": 40,
-  "total_positives": 43,
+  "total_negatives": 41,
+  "total_positives": 44,
   "risk_level": "EXTREME"
 }
