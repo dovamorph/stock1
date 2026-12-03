@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-03 01:39",
+  "updated": "2026-12-04 00:28",
   "sp500": {
-    "close": 7399.43,
-    "change": -4.77,
-    "change_pct": -0.06
+    "close": 7376.34,
+    "change": -24.92,
+    "change_pct": -0.34
   },
   "nasdaq": {
-    "close": 24608.89,
-    "change": -191.16,
-    "change_pct": -0.77
+    "close": 24671.63,
+    "change": -17.38,
+    "change_pct": -0.07
   },
   "vix": {
-    "close": 19.13,
+    "close": 19.74,
     "level": "안정"
   }
 }
