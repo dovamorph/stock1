@@ -90,8 +90,8 @@
       "reason": "손절 -8.2%"
     }
   ],
-  "_kospi_ch5": 15.02,
-  "_kospi_ch1": 2.46,
+  "_kospi_ch5": 15.23,
+  "_kospi_ch1": 2.65,
   "_regime": "SIDEWAYS",
   "recent_exits": {
     "064350": {
@@ -125,5 +125,5 @@
       "is_loss": true
     }
   },
-  "updated_at": "2026-12-04T10:32:27.077609+09:00"
+  "updated_at": "2026-12-04T11:02:51.946451+09:00"
 }
