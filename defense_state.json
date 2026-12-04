@@ -12,11 +12,6 @@
   "hard_stop_active": false,
   "log": [
     {
-      "time": "2026-11-23 03:02:24",
-      "level": "WARN",
-      "event": "갭다운 -5.33% [KOSPI]"
-    },
-    {
       "time": "2026-11-23 03:32:34",
       "level": "WARN",
       "event": "갭다운 -4.06% [KOSPI]"
@@ -260,6 +255,11 @@
       "time": "2026-12-04 06:02:28",
       "level": "WARN",
       "event": "갭다운 -5.23% [KOSPI]"
+    },
+    {
+      "time": "2026-12-04 06:32:21",
+      "level": "WARN",
+      "event": "갭다운 -5.02% [KOSPI]"
     }
   ]
 }
