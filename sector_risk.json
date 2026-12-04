@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T23:45:08.776465+09:00",
-  "date": "20261203",
+  "updated_at": "2026-12-04T17:54:05.067866+09:00",
+  "date": "20261204",
   "window_days": 14,
   "sectors": [
     "반도체·AI",
@@ -17,8 +17,8 @@
   "sector_stats": {
     "반도체·AI": {
       "score": 10,
-      "positive_count": 24,
-      "negative_count": 6,
+      "positive_count": 23,
+      "negative_count": 5,
       "recent_events": [
         {
           "date": "20261203",
@@ -53,9 +53,9 @@
       ]
     },
     "건설": {
-      "score": -10,
+      "score": -9,
       "positive_count": 0,
-      "negative_count": 7,
+      "negative_count": 6,
       "recent_events": [
         {
           "date": "20261203",
@@ -91,9 +91,15 @@
     },
     "방산": {
       "score": 10,
-      "positive_count": 16,
+      "positive_count": 15,
       "negative_count": 0,
       "recent_events": [
+        {
+          "date": "20261204",
+          "type": "positive",
+          "headline": "[거시분석] Boy drowns and thousands displaced in Gaza as...",
+          "score": 1
+        },
         {
           "date": "20261203",
           "type": "positive",
@@ -117,12 +123,6 @@
           "type": "positive",
           "headline": "[거시분석] Dozens killed in Myanmar military strikes on ...",
           "score": 3
-        },
-        {
-          "date": "20261129",
-          "type": "positive",
-          "headline": "[거시분석] Taiwan's opposition fends off Beijing critic ...",
-          "score": 3
         }
       ]
     },
@@ -141,8 +141,14 @@
     "금융": {
       "score": -10,
       "positive_count": 0,
-      "negative_count": 8,
+      "negative_count": 9,
       "recent_events": [
+        {
+          "date": "20261204",
+          "type": "negative",
+          "headline": "[거시분석] Boy drowns and thousands displaced in Gaza as...",
+          "score": -1
+        },
         {
           "date": "20261203",
           "type": "negative",
@@ -166,18 +172,12 @@
           "type": "negative",
           "headline": "원/달러 환율, 금리 인상에도 보합권…전날보다 0.5원↓(종합)",
           "score": -1
-        },
-        {
-          "date": "20261126",
-          "type": "negative",
-          "headline": "[거시분석] Israeli judges recommend dropping most seriou...",
-          "score": -3
         }
       ]
     },
     "우주ETF": {
-      "score": 4,
-      "positive_count": 4,
+      "score": 3,
+      "positive_count": 3,
       "negative_count": 0,
       "recent_events": [
         {
@@ -197,12 +197,6 @@
           "type": "positive",
           "headline": "US states sue SpaceX over Grok AI’s creation of child sexual abuse material",
           "score": 1
-        },
-        {
-          "date": "20261119",
-          "type": "positive",
-          "headline": "Charting the world’s biggest IPOs as Anthropic overtakes SpaceX",
-          "score": 1
         }
       ]
     },
@@ -215,8 +209,14 @@
     "전체시장": {
       "score": -10,
       "positive_count": 0,
-      "negative_count": 20,
+      "negative_count": 19,
       "recent_events": [
+        {
+          "date": "20261204",
+          "type": "negative",
+          "headline": "[거시분석] Boy drowns and thousands displaced in Gaza as...",
+          "score": -3
+        },
         {
           "date": "20261203",
           "type": "negative",
@@ -240,67 +240,11 @@
           "type": "negative",
           "headline": "[거시분석] Dozens killed in Myanmar military strikes on ...",
           "score": -4
-        },
-        {
-          "date": "20261129",
-          "type": "negative",
-          "headline": "[거시분석] Taiwan's opposition fends off Beijing critic ...",
-          "score": -4
         }
       ]
     }
   },
   "event_history": [
-    {
-      "date": "20261119",
-      "headline": "Nvidia says it won't reinstate Huang as it reports soaring sales",
-      "impacts": {
-        "반도체·AI": 1
-      },
-      "source": "keyword"
-    },
-    {
-      "date": "20261119",
-      "headline": "Simon Jack: Can Anthropic's record-breaking IPO stop the AI bubble bursting?",
-      "impacts": {
-        "반도체·AI": -1
-      },
-      "source": "keyword"
-    },
-    {
-      "date": "20261119",
-      "headline": "Will laser weapons change warfare?",
-      "impacts": {
-        "방산": 1
-      },
-      "source": "keyword"
-    },
-    {
-      "date": "20261119",
-      "headline": "Charting the world’s biggest IPOs as Anthropic overtakes SpaceX",
-      "impacts": {
-        "우주ETF": 1
-      },
-      "source": "keyword"
-    },
-    {
-      "date": "20261119",
-      "headline": "태국 \"美, 태국산 제품 강제노동 추가 관세 12.5%→10% 인하\"",
-      "impacts": {
-        "전체시장": -1
-      },
-      "source": "keyword"
-    },
-    {
-      "date": "20261119",
-      "headline": "[거시분석] Inside the old gas pipeline where Ukraine is ...",
-      "impacts": {
-        "방산": 2,
-        "건설": -1,
-        "전체시장": -4
-      },
-      "source": "geo_categories"
-    },
     {
       "date": "20261120",
       "headline": "California targets Nvidia in China AI chip probe",
@@ -699,9 +643,19 @@
         "금융": -1
       },
       "source": "geo_categories"
+    },
+    {
+      "date": "20261204",
+      "headline": "[거시분석] Boy drowns and thousands displaced in Gaza as...",
+      "impacts": {
+        "방산": 1,
+        "전체시장": -3,
+        "금융": -1
+      },
+      "source": "geo_categories"
     }
   ],
-  "total_negatives": 41,
-  "total_positives": 44,
+  "total_negatives": 39,
+  "total_positives": 41,
   "risk_level": "EXTREME"
 }
