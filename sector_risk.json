@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:19:34.449128+09:00",
+  "updated_at": "2026-12-05T22:03:49.257496+09:00",
   "date": "20261205",
   "window_days": 14,
   "sectors": [
@@ -17,7 +17,7 @@
   "sector_stats": {
     "반도체·AI": {
       "score": 10,
-      "positive_count": 24,
+      "positive_count": 23,
       "negative_count": 5,
       "recent_events": [
         {
@@ -29,13 +29,7 @@
         {
           "date": "20261205",
           "type": "positive",
-          "headline": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-          "score": 1
-        },
-        {
-          "date": "20261205",
-          "type": "positive",
-          "headline": "Trump joins TSMC groundbreaking for Arizona chip campus",
+          "headline": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
           "score": 1
         },
         {
@@ -48,6 +42,12 @@
           "date": "20261203",
           "type": "positive",
           "headline": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+          "score": 1
+        },
+        {
+          "date": "20261203",
+          "type": "positive",
+          "headline": "Live: Nvidia CEO Jensen Huang to face US Senate hearing over China ties",
           "score": 1
         }
       ]
@@ -97,7 +97,7 @@
         {
           "date": "20261205",
           "type": "positive",
-          "headline": "[거시분석] Rights group urges probe into suspected Israe...",
+          "headline": "[거시분석] Iran’s influenza outbreak could be deadlier t...",
           "score": 1
         },
         {
@@ -146,7 +146,7 @@
         {
           "date": "20261205",
           "type": "negative",
-          "headline": "[거시분석] Rights group urges probe into suspected Israe...",
+          "headline": "[거시분석] Iran’s influenza outbreak could be deadlier t...",
           "score": -1
         },
         {
@@ -214,7 +214,7 @@
         {
           "date": "20261205",
           "type": "negative",
-          "headline": "[거시분석] Rights group urges probe into suspected Israe...",
+          "headline": "[거시분석] Iran’s influenza outbreak could be deadlier t...",
           "score": -2
         },
         {
@@ -638,7 +638,7 @@
     },
     {
       "date": "20261205",
-      "headline": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "headline": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
       "impacts": {
         "반도체·AI": 1
       },
@@ -646,15 +646,7 @@
     },
     {
       "date": "20261205",
-      "headline": "Trump joins TSMC groundbreaking for Arizona chip campus",
-      "impacts": {
-        "반도체·AI": 1
-      },
-      "source": "keyword"
-    },
-    {
-      "date": "20261205",
-      "headline": "[거시분석] Rights group urges probe into suspected Israe...",
+      "headline": "[거시분석] Iran’s influenza outbreak could be deadlier t...",
       "impacts": {
         "방산": 1,
         "전체시장": -2,
@@ -664,6 +656,6 @@
     }
   ],
   "total_negatives": 39,
-  "total_positives": 42,
+  "total_positives": 41,
   "risk_level": "EXTREME"
 }
