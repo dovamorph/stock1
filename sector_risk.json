@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T22:03:49.257496+09:00",
-  "date": "20261205",
+  "updated_at": "2026-12-06T06:47:38.149613+09:00",
+  "date": "20261206",
   "window_days": 14,
   "sectors": [
     "반도체·AI",
@@ -17,9 +17,15 @@
   "sector_stats": {
     "반도체·AI": {
       "score": 10,
-      "positive_count": 23,
+      "positive_count": 24,
       "negative_count": 5,
       "recent_events": [
+        {
+          "date": "20261206",
+          "type": "positive",
+          "headline": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+          "score": 1
+        },
         {
           "date": "20261205",
           "type": "positive",
@@ -42,12 +48,6 @@
           "date": "20261203",
           "type": "positive",
           "headline": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-          "score": 1
-        },
-        {
-          "date": "20261203",
-          "type": "positive",
-          "headline": "Live: Nvidia CEO Jensen Huang to face US Senate hearing over China ties",
           "score": 1
         }
       ]
@@ -95,6 +95,12 @@
       "negative_count": 0,
       "recent_events": [
         {
+          "date": "20261206",
+          "type": "positive",
+          "headline": "[거시분석] Iran’s national identity in the face of the U...",
+          "score": 1
+        },
+        {
           "date": "20261205",
           "type": "positive",
           "headline": "[거시분석] Iran’s influenza outbreak could be deadlier t...",
@@ -117,12 +123,6 @@
           "type": "positive",
           "headline": "[거시분석] Asbestos in the air: Russian strikes spark fe...",
           "score": 1
-        },
-        {
-          "date": "20261201",
-          "type": "positive",
-          "headline": "[거시분석] An Iran-US deal is still possible",
-          "score": 1
         }
       ]
     },
@@ -141,8 +141,14 @@
     "금융": {
       "score": -10,
       "positive_count": 0,
-      "negative_count": 10,
+      "negative_count": 11,
       "recent_events": [
+        {
+          "date": "20261206",
+          "type": "negative",
+          "headline": "[거시분석] Iran’s national identity in the face of the U...",
+          "score": -1
+        },
         {
           "date": "20261205",
           "type": "negative",
@@ -165,12 +171,6 @@
           "date": "20261202",
           "type": "negative",
           "headline": "[거시분석] Asbestos in the air: Russian strikes spark fe...",
-          "score": -1
-        },
-        {
-          "date": "20261201",
-          "type": "negative",
-          "headline": "[거시분석] An Iran-US deal is still possible",
           "score": -1
         }
       ]
@@ -212,6 +212,12 @@
       "negative_count": 19,
       "recent_events": [
         {
+          "date": "20261206",
+          "type": "negative",
+          "headline": "[거시분석] Iran’s national identity in the face of the U...",
+          "score": -3
+        },
+        {
           "date": "20261205",
           "type": "negative",
           "headline": "[거시분석] Iran’s influenza outbreak could be deadlier t...",
@@ -234,26 +240,11 @@
           "type": "negative",
           "headline": "[거시분석] Asbestos in the air: Russian strikes spark fe...",
           "score": -3
-        },
-        {
-          "date": "20261201",
-          "type": "negative",
-          "headline": "[거시분석] An Iran-US deal is still possible",
-          "score": -2
         }
       ]
     }
   },
   "event_history": [
-    {
-      "date": "20261121",
-      "headline": "[거시분석] What we know about the latest Russian missile...",
-      "impacts": {
-        "방산": 1,
-        "전체시장": -1
-      },
-      "source": "geo_categories"
-    },
     {
       "date": "20261122",
       "headline": "[거시분석] What we know about the latest Russian missile...",
@@ -653,9 +644,27 @@
         "금융": -1
       },
       "source": "geo_categories"
+    },
+    {
+      "date": "20261206",
+      "headline": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+      "impacts": {
+        "반도체·AI": 1
+      },
+      "source": "keyword"
+    },
+    {
+      "date": "20261206",
+      "headline": "[거시분석] Iran’s national identity in the face of the U...",
+      "impacts": {
+        "방산": 1,
+        "전체시장": -3,
+        "금융": -1
+      },
+      "source": "geo_categories"
     }
   ],
-  "total_negatives": 39,
-  "total_positives": 41,
+  "total_negatives": 40,
+  "total_positives": 42,
   "risk_level": "EXTREME"
 }
