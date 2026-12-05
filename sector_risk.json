@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:49:46.065175+09:00",
+  "updated_at": "2026-12-05T11:19:34.449128+09:00",
   "date": "20261205",
   "window_days": 14,
   "sectors": [
@@ -35,7 +35,7 @@
         {
           "date": "20261205",
           "type": "positive",
-          "headline": "트럼프 \"TSMC, 텍사스에도 반도체 공장 하나 지을 듯\"",
+          "headline": "Trump joins TSMC groundbreaking for Arizona chip campus",
           "score": 1
         },
         {
@@ -53,16 +53,10 @@
       ]
     },
     "건설": {
-      "score": -10,
+      "score": -8,
       "positive_count": 0,
-      "negative_count": 6,
+      "negative_count": 5,
       "recent_events": [
-        {
-          "date": "20261205",
-          "type": "negative",
-          "headline": "[거시분석] Jerusalem Daily: Newborn dies of cold in Gaza",
-          "score": -2
-        },
         {
           "date": "20261203",
           "type": "negative",
@@ -86,6 +80,12 @@
           "type": "negative",
           "headline": "[거시분석] Russia's own figures show it has lost nearly ...",
           "score": -2
+        },
+        {
+          "date": "20261124",
+          "type": "negative",
+          "headline": "[거시분석] UK sanctions top Myanmar military leaders aft...",
+          "score": -1
         }
       ]
     },
@@ -97,8 +97,8 @@
         {
           "date": "20261205",
           "type": "positive",
-          "headline": "[거시분석] Jerusalem Daily: Newborn dies of cold in Gaza",
-          "score": 3
+          "headline": "[거시분석] Rights group urges probe into suspected Israe...",
+          "score": 1
         },
         {
           "date": "20261204",
@@ -146,7 +146,7 @@
         {
           "date": "20261205",
           "type": "negative",
-          "headline": "[거시분석] Jerusalem Daily: Newborn dies of cold in Gaza",
+          "headline": "[거시분석] Rights group urges probe into suspected Israe...",
           "score": -1
         },
         {
@@ -214,8 +214,8 @@
         {
           "date": "20261205",
           "type": "negative",
-          "headline": "[거시분석] Jerusalem Daily: Newborn dies of cold in Gaza",
-          "score": -5
+          "headline": "[거시분석] Rights group urges probe into suspected Israe...",
+          "score": -2
         },
         {
           "date": "20261204",
@@ -646,7 +646,7 @@
     },
     {
       "date": "20261205",
-      "headline": "트럼프 \"TSMC, 텍사스에도 반도체 공장 하나 지을 듯\"",
+      "headline": "Trump joins TSMC groundbreaking for Arizona chip campus",
       "impacts": {
         "반도체·AI": 1
       },
@@ -654,17 +654,16 @@
     },
     {
       "date": "20261205",
-      "headline": "[거시분석] Jerusalem Daily: Newborn dies of cold in Gaza",
+      "headline": "[거시분석] Rights group urges probe into suspected Israe...",
       "impacts": {
-        "방산": 3,
-        "건설": -2,
-        "전체시장": -5,
+        "방산": 1,
+        "전체시장": -2,
         "금융": -1
       },
       "source": "geo_categories"
     }
   ],
-  "total_negatives": 40,
+  "total_negatives": 39,
   "total_positives": 42,
   "risk_level": "EXTREME"
 }
